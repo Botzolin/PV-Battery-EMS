@@ -2,4 +2,4 @@
 
 ## Research Question
 
-Poate un sistem de management energetic bazat pe Reinforcement Learning să reducă costul energiei și utilizarea rețelei, păstrând bateria în condiții sigure de funcționare, într-un sistem PV–BESS modelat fizic, în condiții variabile de producție, consum și preț?
+Într-un sistem fotovoltaic cu baterie conectat la rețea, cât de mult poate un controler bazat pe reinforcement learning să reducă costul energiei față de strategii bazate pe reguli și cum se compară cu un controler predictiv MPC, pe profiluri de producție și consum nefolosite la antrenare, respectând limitele bateriei?
