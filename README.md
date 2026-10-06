@@ -1,5 +1,4 @@
 # Description
----
 
 ## Research Question
 
