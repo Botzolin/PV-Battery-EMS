@@ -1,0 +1,9 @@
+# Fisiere generate de Simulink
+slprj/
+*.slxc
+codegen/
+
+# Backupuri MATLAB/Simulink
+*.asv
+*.m~
+*.slx~
