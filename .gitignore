@@ -7,3 +7,5 @@ codegen/
 *.asv
 *.m~
 *.slx~
+
+/agents/DQN_100_episodes.mat
