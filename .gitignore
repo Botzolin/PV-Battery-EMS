@@ -8,4 +8,4 @@ codegen/
 *.m~
 *.slx~
 
-/agents/DQN_100_episodes.mat
+agents/nominal/DQN_100_episodes.mat

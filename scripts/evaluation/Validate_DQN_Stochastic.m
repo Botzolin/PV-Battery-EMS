@@ -4,9 +4,9 @@
 
 %%\ 1. Load validation scenarios and trained agent
 
-load("Validation_Scenarios.mat");
+load("resources/scenarios/Validation_Scenarios.mat");
 
-load("agents/DQN_Stochastic_500_LF96.mat", ...
+load("agents/stochastic/DQN_Stochastic_500_LF96.mat", ...
     "agentDQN_stochastic");
 
 mdl = "Microgrid_EMS_Stochastic";
@@ -79,7 +79,7 @@ grid on; %[output:8ea9d4df]
 
 %%\ 7. Save validation results
 
-save("Validation_DQN_500.mat","results");
+save("results/validation/Validation_DQN_500.mat","results");
 
 
 %[appendix]{"version":"1.0"}

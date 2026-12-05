@@ -33,8 +33,8 @@ envDQN_stochastic.UseFastRestart = "off";
 
 %%\ 5. Save trained agent
 
-save("agents/DQN_Stochastic_500_LF96.mat", ...
-    "agentDQN_stochastic", "-v7.3");
+save("agents/stochastic/DQN_Stochastic_500_LF96.mat", ...
+    "agentDQN_stochastic","-v7.3");
 
 %%\ 6. Training performance
 

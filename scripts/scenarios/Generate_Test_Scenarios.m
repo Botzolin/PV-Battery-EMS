@@ -39,7 +39,7 @@ t = (0:N-1)' * 900;
 
 %%\ 4. Save test scenarios
 
-save("Test_Scenarios.mat", ...
+save("resources/scenarios/Test_Scenarios.mat", ...
     "weatherTest","loadTest","priceTest","t");
 
 disp("Test scenarios generated successfully."); %[output:47dd6fba]
